@@ -11,7 +11,7 @@ if st.button("시 작성"):
     if subject.strip():
         with st.spinner("시 작성중 ..."):
             result = client.models.generate_content(
-                model="gemini-2.5-flash",
+                model="gemini-3.5-flash-lite",
                 contents=subject + "에 대한 시를 써줘"
             )
             st.write(result.text)
