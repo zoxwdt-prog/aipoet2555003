@@ -1,5 +1,2 @@
-python-dotenv
-openai
-langchain
-langchain-openai
 streamlit
+google-genai
